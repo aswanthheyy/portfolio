@@ -40,6 +40,26 @@ export default function Footer() {
           </a>
 
           <a
+            href={PERSONAL_INFO.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-[#A1A1AA] transition-colors hover:text-red-300"
+          >
+            <span>GitHub</span>
+            <ExternalLink className="h-3 w-3" aria-hidden="true" />
+          </a>
+
+          <a
+            href={PERSONAL_INFO.medium}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-[#A1A1AA] transition-colors hover:text-red-300"
+          >
+            <span>Medium</span>
+            <ExternalLink className="h-3 w-3" aria-hidden="true" />
+          </a>
+
+          <a
             href="#top"
             className="inline-flex items-center gap-1 rounded-md border border-[#1F2028] bg-[#0F1014] px-3 py-1.5 text-[#D4D4D8] transition-colors hover:border-red-500/50 hover:text-white"
           >

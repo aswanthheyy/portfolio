@@ -195,6 +195,26 @@ export default function IntroShowcase() {
                   <span>LinkedIn</span>
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
+
+                <a
+                  href={PERSONAL_INFO.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg px-3 py-3 text-xs font-medium text-[#A1A1AA] transition-colors hover:text-red-400"
+                >
+                  <span>GitHub</span>
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+
+                <a
+                  href={PERSONAL_INFO.medium}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg px-3 py-3 text-xs font-medium text-[#A1A1AA] transition-colors hover:text-red-400"
+                >
+                  <span>Medium</span>
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
               </div>
             </div>
 
@@ -336,6 +356,26 @@ export default function IntroShowcase() {
                 className="inline-flex items-center gap-1.5 px-2.5 py-2.5 text-xs font-medium text-[#A1A1AA]"
               >
                 <span>LinkedIn</span>
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+
+              <a
+                href={PERSONAL_INFO.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-2.5 text-xs font-medium text-[#A1A1AA]"
+              >
+                <span>GitHub</span>
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+
+              <a
+                href={PERSONAL_INFO.medium}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-2.5 text-xs font-medium text-[#A1A1AA]"
+              >
+                <span>Medium</span>
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
             </div>

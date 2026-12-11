@@ -5,9 +5,9 @@ import {
   CheckCircle2,
   Copy,
   ExternalLink,
+  Github,
   Mail,
   MapPin,
-  Phone,
   Send,
 } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
@@ -135,41 +135,6 @@ export default function Contact() {
               </button>
             </div>
 
-            <div className="dark-card-hover flex items-center justify-between gap-3 p-4 sm:p-5">
-              <div className="flex min-w-0 items-center gap-3.5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#1F2028] bg-[#060608] text-red-400">
-                  <Phone className="h-4 w-4" aria-hidden="true" />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-xs text-[#71717A]">Phone</p>
-                  <a
-                    href={PERSONAL_INFO.phoneHref}
-                    className="block truncate text-sm font-medium text-[#F5F5F7] transition-colors hover:text-red-300"
-                  >
-                    {PERSONAL_INFO.phone}
-                  </a>
-                </div>
-              </div>
-              <button
-                type="button"
-                onClick={() => handleCopy(PERSONAL_INFO.phone, 'phone')}
-                aria-label="Copy phone number"
-                className="inline-flex shrink-0 items-center gap-1 rounded-md border border-[#1F2028] bg-[#060608] px-2.5 py-1.5 text-xs text-[#A1A1AA] transition-colors hover:border-red-500/45 hover:text-white"
-              >
-                {copiedField === 'phone' ? (
-                  <>
-                    <Check className="h-3.5 w-3.5 text-red-400" aria-hidden="true" />
-                    <span className="text-red-300">Copied</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Copy</span>
-                  </>
-                )}
-              </button>
-            </div>
-
             <a
               href={PERSONAL_INFO.linkedin}
               target="_blank"
@@ -183,7 +148,47 @@ export default function Contact() {
                 <div className="min-w-0">
                   <p className="text-xs text-[#71717A]">LinkedIn</p>
                   <p className="truncate text-sm font-medium text-[#F5F5F7]">
-                    linkedin.com/in/aswanthp9645
+                    www.linkedin.com/in/aswanthp9645
+                  </p>
+                </div>
+              </div>
+              <ExternalLink className="h-4 w-4 shrink-0 text-[#71717A]" aria-hidden="true" />
+            </a>
+
+            <a
+              href={PERSONAL_INFO.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="dark-card-hover flex items-center justify-between gap-3 p-4 sm:p-5"
+            >
+              <div className="flex min-w-0 items-center gap-3.5">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#1F2028] bg-[#060608] text-red-400">
+                  <Github className="h-4 w-4" aria-hidden="true" />
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs text-[#71717A]">GitHub</p>
+                  <p className="truncate text-sm font-medium text-[#F5F5F7]">
+                    github.com/aswanthheyy
+                  </p>
+                </div>
+              </div>
+              <ExternalLink className="h-4 w-4 shrink-0 text-[#71717A]" aria-hidden="true" />
+            </a>
+
+            <a
+              href={PERSONAL_INFO.medium}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="dark-card-hover flex items-center justify-between gap-3 p-4 sm:p-5"
+            >
+              <div className="flex min-w-0 items-center gap-3.5">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#1F2028] bg-[#060608] font-serif text-sm font-bold text-red-400">
+                  M
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs text-[#71717A]">Medium</p>
+                  <p className="truncate text-sm font-medium text-[#F5F5F7]">
+                    medium.com/@a3wanth
                   </p>
                 </div>
               </div>

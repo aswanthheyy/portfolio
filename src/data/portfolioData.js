@@ -4,9 +4,9 @@ export const PERSONAL_INFO = {
   title: 'Cybersecurity Aspirant | SOC Analyst Enthusiast | Security Researcher',
   location: 'Kozhikode, Kerala, India',
   email: 'aswanthp9645@gmail.com',
-  phone: '+91-8086911263',
-  phoneHref: 'tel:+918086911263',
-  linkedin: 'https://linkedin.com/in/aswanthp9645',
+  linkedin: 'https://www.linkedin.com/in/aswanthp9645',
+  github: 'https://github.com/aswanthheyy',
+  medium: 'https://medium.com/@a3wanth',
   targetRoles: [
     'SOC Analyst (L1)',
     'Junior Security Analyst',
